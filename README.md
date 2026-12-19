@@ -18,18 +18,18 @@ The main objectives of this repository are:
 ## 📂 Repository Structure
 
 ```text
-TryHackMe-Notes/
+THM_ROOM_NOTES/
 │
 ├── README.md
 │
-├── Day-01/
-│   └── notes.md
+├── ROOM1/
+│   └── <room tittle>.txt
 │
-├── Day-02/
-│   └── notes.md
+├── ROOM2/
+│   └── <room tittle>.txt
 │
-└── Day-03/
-    └── notes.md
+└── ROOM3/
+    └── <room tittle>.txt
 ```
 
 ## 📝 Learning Progress
