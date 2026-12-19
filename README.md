@@ -23,21 +23,14 @@ THM_ROOM_NOTES/
 ├── README.md
 │
 ├── ROOM1/
-│   └── <room tittle>.txt
+│   └── <room tittle>.md
 │
 ├── ROOM2/
-│   └── <room tittle>.txt
+│   └── <room tittle>.md
 │
 └── ROOM3/
-    └── <room tittle>.txt
+    └── <room tittle>.md
 ```
-
-## 📝 Learning Progress
-
-| Day | Topic | Status |
-|-----|-------|--------|
-| 01 | Security Testing Methodology | ✅ Completed |
-| 02 | Upcoming | ⏳ Pending |
 
 ## 📖 Notes Format
 
@@ -66,6 +59,8 @@ Each room contains:
 ## ⚠️ Disclaimer
 
 This repository is intended for educational purposes only. All practical activities should be performed within authorised environments and agreed scope.
+
+[for making notes i am using Ai and revising it regularly, i do not owe any credit for the notes]
 
 ## 👨‍💻 Author
 
